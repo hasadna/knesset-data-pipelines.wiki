@@ -8,4 +8,4 @@ We use very standard tools and processes - if you are familiar with them it shou
 
 To start contributing, first choose an issue (You can filter the issues using labels like `help wanted` or `hacktoberfest`), write in the issue comments if you have any questions or clarifications.
 
-Once you are ready to develope - follow the [project README](https://github.com/hasadna/knesset-data-pipelines/blob/master/README.md) for more details about the project and instructions to install a local development environment.
+Once you are ready to develope - follow the [README](https://github.com/hasadna/knesset-data-pipelines/blob/master/README.md) for more details about the project and instructions to install a local development environment.
