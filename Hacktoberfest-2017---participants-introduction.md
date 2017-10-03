@@ -1,4 +1,4 @@
-Hey there [Hacktoberfest]() participants!
+Hey there [Hacktoberfest](https://hacktoberfest.digitalocean.com/) participants!
 
 We are very happy that you are considering contributing to our project.
 
